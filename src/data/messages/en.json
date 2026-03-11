@@ -1,0 +1,79 @@
+{
+  "common": {
+    "brandTag": "Professional bridge between skilled trades and real opportunities",
+    "ctaPrimary": "Browse leads",
+    "ctaSecondary": "How it works",
+    "verified": "Verified",
+    "premium": "Premium",
+    "available": "Available",
+    "soldOut": "Sold out",
+    "balance": "Balance",
+    "adminAccess": "Demo admin access",
+    "localeSwitch": "Language"
+  },
+  "nav": {
+    "home": "Home",
+    "howItWorks": "How it works",
+    "pricing": "Pricing",
+    "leads": "Leads",
+    "dashboard": "Dashboard",
+    "purchases": "Purchases",
+    "profile": "Profile",
+    "admin": "Admin",
+    "login": "Sign in",
+    "register": "Register",
+    "logout": "Logout"
+  },
+  "marketing": {
+    "heroTitle": "Buy access to trade service leads in fewer than three clicks.",
+    "heroBody": "Direct Ya connects technicians and skilled professionals with active opportunities curated by an administrator, without relying only on word of mouth.",
+    "heroCardTitle": "Structured purchase flow",
+    "heroCardBody": "Browse, validate availability, unlock with balance and report contact or close outcomes.",
+    "socialProofTitle": "Stories that build trust",
+    "howTitle": "How Direct Ya works",
+    "pricingTitle": "A simple model to buy access",
+    "seoGridTitle": "Explore by trade or city",
+    "suggestedTitle": "Suggested opportunities"
+  },
+  "auth": {
+    "loginTitle": "Sign in to your account",
+    "registerTitle": "Create your professional profile",
+    "email": "Email",
+    "password": "Password",
+    "fullName": "Full name",
+    "phone": "Phone",
+    "city": "City",
+    "trades": "Trades",
+    "submitLogin": "Sign in",
+    "submitRegister": "Create account",
+    "demoHint": "Demo users: pro@directya.com / Pro12345! | admin@directya.com / Admin123!"
+  },
+  "dashboard": {
+    "welcome": "Professional dashboard",
+    "overview": "Overview",
+    "suggestions": "Suggestions for your profile",
+    "emptyPurchases": "You have not purchased any leads yet."
+  },
+  "leads": {
+    "title": "Lead catalog",
+    "filters": "Smart filters",
+    "buy": "Buy access",
+    "alreadyUnlocked": "Contact unlocked",
+    "contactLocked": "Contact stays blurred until purchase is completed",
+    "maxSales": "Up to 3 sales per lead",
+    "detail": "Lead detail",
+    "location": "Location",
+    "price": "Price",
+    "sales": "Sales"
+  },
+  "purchases": {
+    "title": "Purchase history",
+    "detailTitle": "Purchased lead follow-up",
+    "report": "Report follow-up"
+  },
+  "admin": {
+    "title": "Admin panel",
+    "newLead": "New lead",
+    "publishLead": "Publish opportunity"
+  }
+}

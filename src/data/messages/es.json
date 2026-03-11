@@ -1,0 +1,79 @@
+{
+  "common": {
+    "brandTag": "Puente profesional entre oficios y oportunidades reales",
+    "ctaPrimary": "Explorar leads",
+    "ctaSecondary": "Ver como funciona",
+    "verified": "Verificado",
+    "premium": "Premium",
+    "available": "Disponible",
+    "soldOut": "Agotado",
+    "balance": "Saldo",
+    "adminAccess": "Acceso admin demo",
+    "localeSwitch": "Idioma"
+  },
+  "nav": {
+    "home": "Inicio",
+    "howItWorks": "Como funciona",
+    "pricing": "Precios",
+    "leads": "Leads",
+    "dashboard": "Dashboard",
+    "purchases": "Compras",
+    "profile": "Perfil",
+    "admin": "Admin",
+    "login": "Ingresar",
+    "register": "Registro",
+    "logout": "Salir"
+  },
+  "marketing": {
+    "heroTitle": "Compra acceso a clientes potenciales de oficios en menos de tres clics.",
+    "heroBody": "Direct Ya conecta tecnicos y especialistas con oportunidades activas verificadas por un administrador, sin depender solo del voz a voz.",
+    "heroCardTitle": "Flujo de compra serio",
+    "heroCardBody": "Explora, valida disponibilidad, compra con saldo y reporta si hubo contacto o cierre.",
+    "socialProofTitle": "Historias que convierten",
+    "howTitle": "Como funciona Direct Ya",
+    "pricingTitle": "Modelo simple para comprar acceso",
+    "seoGridTitle": "Explora por oficio o ciudad",
+    "suggestedTitle": "Oportunidades sugeridas"
+  },
+  "auth": {
+    "loginTitle": "Ingresa a tu cuenta",
+    "registerTitle": "Crea tu perfil profesional",
+    "email": "Correo",
+    "password": "Contrasena",
+    "fullName": "Nombre completo",
+    "phone": "Telefono",
+    "city": "Ciudad",
+    "trades": "Oficios",
+    "submitLogin": "Entrar",
+    "submitRegister": "Crear cuenta",
+    "demoHint": "Usuario demo: pro@directya.com / Pro12345! | admin@directya.com / Admin123!"
+  },
+  "dashboard": {
+    "welcome": "Panel profesional",
+    "overview": "Resumen",
+    "suggestions": "Sugerencias segun tu perfil",
+    "emptyPurchases": "Aun no has comprado leads."
+  },
+  "leads": {
+    "title": "Catalogo de leads",
+    "filters": "Filtros inteligentes",
+    "buy": "Comprar acceso",
+    "alreadyUnlocked": "Contacto desbloqueado",
+    "contactLocked": "Contacto bloqueado hasta completar la compra",
+    "maxSales": "Maximo 3 ventas por lead",
+    "detail": "Detalle del lead",
+    "location": "Ubicacion",
+    "price": "Precio",
+    "sales": "Ventas"
+  },
+  "purchases": {
+    "title": "Historial de compras",
+    "detailTitle": "Seguimiento del lead comprado",
+    "report": "Reportar seguimiento"
+  },
+  "admin": {
+    "title": "Panel administrativo",
+    "newLead": "Nuevo lead",
+    "publishLead": "Publicar oportunidad"
+  }
+}

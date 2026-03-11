@@ -1,0 +1,19 @@
+:root {
+  --brand-primary: #1a2b48;
+  --brand-primary-strong: #10203a;
+  --brand-accent: #00d1b2;
+  --brand-accent-strong: #00b79b;
+  --brand-highlight: #ffb800;
+  --surface-base: #f4f7f9;
+  --surface-strong: #e6eef2;
+  --surface-page: #f7fbfc;
+  --ink-base: #13233e;
+  --ink-muted: #5f708c;
+  --border-soft: rgba(26, 43, 72, 0.1);
+  --success: #16a34a;
+  --danger: #dc2626;
+  --radius-card: 12px;
+  --radius-pill: 999px;
+  --shadow-card: 0 20px 60px rgba(17, 36, 61, 0.08);
+  --shadow-soft: 0 12px 30px rgba(17, 36, 61, 0.06);
+}
